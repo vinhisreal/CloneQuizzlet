@@ -1,0 +1,9 @@
+services:
+  lexiflip:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: lexiflip-vocab
+    ports:
+      - "8080:80"
+    restart: unless-stopped
